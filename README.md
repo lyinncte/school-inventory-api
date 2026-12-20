@@ -2,7 +2,7 @@
 
 Backend REST API **Sistem Inventaris Sekolah** untuk mengelola katalog barang, peminjaman oleh siswa/guru, pengembalian barang, serta pencatatan aktivitas (audit log). Dibangun dengan **Node.js, Express.js, dan MongoDB (Mongoose)** menggunakan arsitektur **Controller → Service → Model**.
 
-> **Demo online:** `https://school-inventory-api.vercel.app` | **Swagger:** `https://school-inventory-api.vercel.app/api-docs`
+> **Demo online:** `https://school-inventory-apii-a4wns13ar-serapwine03-1528.vercel.app/` | **Swagger:** `https://school-inventory-apii-a4wns13ar-serapwine03-1528.vercel.app/api-docs/`
 
 
 ## Daftar Isi
@@ -190,8 +190,8 @@ Proyek ini dapat dijalankan secara online di **Vercel** sebagai Serverless Funct
 5. **Isi data awal (sekali saja)** dari komputer lokal dengan `MONGO_URI` yang mengarah ke database Atlas yang sama: `npm run seed`.
 
 ### Verifikasi
-- Buka `https://NAMA-PROYEK-KAMU.vercel.app/` untuk melihat response JSON `School Inventory API berjalan`.
-- Buka `https://NAMA-PROYEK-KAMU.vercel.app/api-docs` untuk Swagger UI.
+- Buka `https://school-inventory-apii-a4wns13ar-serapwine03-1528.vercel.app/` untuk melihat response JSON `School Inventory API berjalan`.
+- Buka `https://school-inventory-apii-a4wns13ar-serapwine03-1528.vercel.app/api-docs/` untuk Swagger UI.
 - Uji endpoint lewat Postman dengan mengganti variabel `baseUrl` ke URL Vercel.
 
 ### Troubleshooting
