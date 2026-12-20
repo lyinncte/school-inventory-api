@@ -81,7 +81,7 @@ vercel.json       konfigurasi routing dan bundling Vercel
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/<username>/school-inventory-api.git
+git clone https://github.com/lyinncte/school-inventory-api.git
 cd school-inventory-api
 
 # 2. Pasang dependensi
@@ -205,5 +205,5 @@ Proyek ini dapat dijalankan secara online di **Vercel** sebagai Serverless Funct
 
 Setiap `git push` ke branch `main` akan otomatis memicu deploy ulang.
 
-## Lisensi
-Proyek ini dibuat untuk keperluan pembelajaran (program magang).
+## Penulis
+MUHAMMAD DZAKKY, SMKN 12 Kab.Tangerang
